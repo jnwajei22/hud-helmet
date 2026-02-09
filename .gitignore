@@ -1,0 +1,40 @@
+# KiCad
+*.bak
+*.bck
+*.sch-bak
+*.kicad_sch-bak
+*.tmp
+*.tmp-bak
+*.kicad_prl
+*.kicad_wks
+*.kicad_pcb-bak
+*.kicad_dru
+*.net
+*.xml
+*.cache
+*-cache
+fp-info-cache
+sym-lib-table-backup
+__pycache__/
+*.zip
+*.tar.gz
+
+# ESP32 (ESP-IDF or Arduino)
+build/
+*.elf
+*.bin
+*.map
+sdkconfig
+sdkconfig.old
+partition_table/
+*.pyc
+*.pyo
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.code-workspace
